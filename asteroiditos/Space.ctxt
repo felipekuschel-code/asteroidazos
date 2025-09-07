@@ -1,0 +1,15 @@
+#BlueJ class context
+comment0.target=Space
+comment1.params=
+comment1.target=Space()
+comment2.params=
+comment2.target=void\ act()
+comment3.params=
+comment3.target=void\ checkAsteroids()
+comment4.params=
+comment4.target=void\ removeAsteroids()
+comment5.params=count
+comment5.target=void\ addAsteroids(int)
+comment6.params=number
+comment6.target=void\ createStars(int)
+numComments=7
